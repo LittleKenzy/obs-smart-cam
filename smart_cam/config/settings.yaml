@@ -1,0 +1,26 @@
+camera:
+  index: 0
+  width: 1280
+  height: 720
+  fps: 30
+  flip: true
+
+obs:
+  host: "localhost"
+  port: 4455
+  password: "password"  # Change this to your OBS WebSocket password
+
+gesture:
+  detection_confidence: 0.7
+  tracking_confidence: 0.5
+  debounce_frames: 5      # Number of frames a gesture must be held to be registered
+  swipe_threshold: 0.15   # X-axis movement relative to screen width
+
+auto_crop:
+  enabled: true
+  smooth_factor: 0.1      # Lower is smoother, higher is more responsive (0.0 - 1.0)
+  zoom_level: 1.5         # How much to crop in
+  face_padding: 50        # Padding around detection in pixels
+
+system:
+  log_level: "INFO"       # DEBUG, INFO, WARNING, ERROR
